@@ -83,7 +83,7 @@ def main():
             'hunabku',
             'pymongo',
             'cvlac-json>=0.7',  # other_products and patents
-            'gruplac-json',  # to_jsonld: unreleased, >0.3.0
+            'gruplac-json>=0.4.1.dev0',  # to_jsonld (restrepo/gruplac-json#5): first version after 0.4.0
         ],
     )
 
