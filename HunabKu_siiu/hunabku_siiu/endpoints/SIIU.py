@@ -258,6 +258,8 @@ class SIIU(HunabkuPluginBase):
             # all the products for the user
             curl -i https://apis.colav.co/siiu/info?apikey=XXXX
         """
+        if not self.valid_apikey():
+            return self.apikey_error()
         data = list(self.dbclient[self.config.mdb_name]
                     ["project"].find({}, {'_id': 0, 'CODIGO': 1}))
         response = self.app.response_class(
